@@ -1,6 +1,6 @@
 # ATOM Portfolio
 
-Static portfolio for ATOM, featuring 17 projects across media, business, communication, developer tools, games and AI.
+Static portfolio for ATOM, featuring 18 projects across media, business, communication, developer tools, games and AI.
 
 Live portfolio: [mratom.asia](https://mratom.asia/).
 
@@ -16,6 +16,7 @@ Live portfolio: [mratom.asia](https://mratom.asia/).
 - ATOM Universal Builder
 - AI SRT Editor
 - AI Video & Photo Enhancer Pro
+- A Shan App
 - Royal Chess Arena
 - Hidden Camera Detector
 - SOUL Meeting

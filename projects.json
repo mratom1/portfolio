@@ -369,6 +369,31 @@
     "color": "#fa89bd"
   },
   {
+    "id": "a-shan",
+    "title": "A Shan App",
+    "category": "games",
+    "label": "REALTIME CARD GAME",
+    "description": "A cross-platform multiplayer app for the traditional Shan Koe Mee card game.",
+    "detail": "A Shan brings Shan Koe Mee to Android, Windows and the web. Players can join public or private tables, play synchronized rounds and return to their current table after reconnecting. A separate management app supports operations.",
+    "features": [
+      "Public and private multiplayer tables",
+      "Synchronized rounds with animated dealing and card reveals",
+      "Table recovery after reconnecting",
+      "Separate management app"
+    ],
+    "platforms": ["Android", "Windows", "Web"],
+    "stack": ["Flutter", "Dart", "Go", "PostgreSQL", "WebSockets"],
+    "tags": ["Shan Koe Mee", "Multiplayer", "Flutter"],
+    "tone": "green",
+    "color": "#d8ff66",
+    "icon": "assets/projects/a-shan-icon.png",
+    "image": "assets/projects/a-shan.webp",
+    "imageCaption": "Game lobby preview",
+    "imageLayout": "landscape",
+    "imageWidth": 1280,
+    "imageHeight": 606
+  },
+  {
     "id": "royal-chess-arena",
     "title": "Royal Chess Arena",
     "category": "games",
