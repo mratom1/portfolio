@@ -21,7 +21,11 @@
     ],
     "platforms": [
       "Windows",
-      "Android"
+      "Android",
+      "Android TV",
+      "Web",
+      "Linux",
+      "macOS"
     ],
     "icon": "assets/projects/relaxation-icon.png",
     "image": "assets/projects/relaxation.webp",
@@ -381,9 +385,23 @@
       "Table recovery after reconnecting",
       "Separate management app"
     ],
-    "platforms": ["Android", "Windows", "Web"],
-    "stack": ["Flutter", "Dart", "Go", "PostgreSQL", "WebSockets"],
-    "tags": ["Shan Koe Mee", "Multiplayer", "Flutter"],
+    "platforms": [
+      "Android",
+      "Windows",
+      "Web"
+    ],
+    "stack": [
+      "Flutter",
+      "Dart",
+      "Go",
+      "PostgreSQL",
+      "WebSockets"
+    ],
+    "tags": [
+      "Shan Koe Mee",
+      "Multiplayer",
+      "Flutter"
+    ],
     "tone": "green",
     "color": "#d8ff66",
     "icon": "assets/projects/a-shan-icon.png",
